@@ -1,10 +1,10 @@
 <a href="https://goelaarav.dpdns.org/"><img src="assets/chennai.webp" width="100%" alt="Aarav Goel — Full-stack developer in Chennai, India" /></a>
 
 <p align="center">
-  <a href="https://goelaarav.dpdns.org/"><img width="24%" src="assets/portfolio.svg" alt="Portfolio" /></a>
-  <a href="https://goelaarav.dpdns.org/Aarav-Goel-Resume.pdf"><img width="24%" src="assets/resume.svg" alt="Résumé" /></a>
-  <a href="https://www.linkedin.com/in/aaravgoel12/"><img width="24%" src="assets/linkedin.svg" alt="LinkedIn" /></a>
-  <a href="mailto:goelaarav290@gmail.com"><img width="24%" src="assets/email.svg" alt="Email" /></a>
+  <a href="https://goelaarav.dpdns.org/"><img width="128" src="assets/portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://goelaarav.dpdns.org/Aarav-Goel-Resume.pdf"><img width="128" src="assets/resume.svg" alt="Résumé" /></a>
+  <a href="https://www.linkedin.com/in/aaravgoel12/"><img width="128" src="assets/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:goelaarav290@gmail.com"><img width="128" src="assets/email.svg" alt="Email" /></a>
 </p>
 
 <p align="center">
@@ -23,9 +23,9 @@
   <strong>EdutechSRM for Android</strong><br />
   See your next class and attendance right on your home screen.<br />
   <code>Flutter</code> <code>Dart</code> <code>Riverpod</code> <code>Kotlin</code><br />
-  <a href="h  <a href="https://play.google.com/store/apps/details?id=in.edutechsrm.app"><img src="assets/google-play.png" width="27%" alt="Get it on Google Play" /></a>
-  <a href="https://github.com/coderaarav12/edutechsrm-android"><img src="assets/showcase.svg" width="27%" alt="Android showcase" /></a>
-  <a href="https://github.com/coderaarav12/edutechsrm-android/releases/latest"><img src="assets/releases.svg" width="27%" alt="Release notes" /></a>
+  <a href="https://play.google.com/store/apps/details?id=in.edutechsrm.app"><img src="assets/google-play.png" width="136" alt="Get it on Google Play" /></a>
+  <a href="https://github.com/coderaarav12/edutechsrm-android"><img src="assets/showcase.svg" width="136" alt="Android showcase" /></a>
+  <a href="https://github.com/coderaarav12/edutechsrm-android/releases/latest"><img src="assets/releases.svg" width="136" alt="Release notes" /></a>
 </p>
 
 ---
