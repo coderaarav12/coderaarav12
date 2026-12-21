@@ -1,23 +1,40 @@
 <a href="https://goelaarav.dpdns.org/"><img src="assets/chennai.webp" width="100%" alt="Aarav Goel — Full-stack developer in Chennai, India" /></a>
 
 <p align="center">
-  <a href="https://goelaarav.dpdns.org/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://goelaarav.dpdns.org/Aarav-Goel-Resume.pdf">Résumé</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/aaravgoel12/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:goelaarav290@gmail.com">Email</a>
+  <a href="https://goelaarav.dpdns.org/"><img width="24%" src="assets/portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://goelaarav.dpdns.org/Aarav-Goel-Resume.pdf"><img width="24%" src="assets/resume.svg" alt="Résumé" /></a>
+  <a href="https://www.linkedin.com/in/aaravgoel12/"><img width="24%" src="assets/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:goelaarav290@gmail.com"><img width="24%" src="assets/email.svg" alt="Email" /></a>
 </p>
 
-I’m **Aarav**, a full-stack developer from **Chennai, India**. I study computer science with a focus on AI and machine learning at **SRMIST Kattankulathur**.
-
-Most of my projects start with something I do every day, like checking my next class or picking a movie. Away from code, I’ve spent over three years editing video and making motion graphics in Premiere Pro and After Effects.
+<p align="center">
+  <strong>Chennai</strong> &nbsp;✦&nbsp; AI/ML at SRMIST &nbsp;✦&nbsp; Video editor
+</p>
 
 ## <img src="assets/folder.svg" width="26" alt="" /> &nbsp;Selected work
 
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=in.edutechsrm.app"><img src="assets/campus.webp" width="63%" alt="EdutechSRM — Get the Android app on Google Play" /></a>
+  <a href="https://github.com/coderaarav12/edutechsrm-android"><img src="assets/home.webp" width="17.3%" alt="Today's classes" /></a>
+  <a href="https://github.com/coderaarav12/edutechsrm-android"><img src="assets/attendance.webp" width="17.3%" alt="Attendance by course" /></a>
+</p>
+
+<p align="center">
+  <strong>EdutechSRM for Android</strong><br />
+  See your next class and attendance right on your home screen.<br />
+  <code>Flutter</code> <code>Dart</code> <code>Riverpod</code> <code>Kotlin</code><br />
+  <a href="h  <a href="https://play.google.com/store/apps/details?id=in.edutechsrm.app"><img src="assets/google-play.png" width="27%" alt="Get it on Google Play" /></a>
+  <a href="https://github.com/coderaarav12/edutechsrm-android"><img src="assets/showcase.svg" width="27%" alt="Android showcase" /></a>
+  <a href="https://github.com/coderaarav12/edutechsrm-android/releases/latest"><img src="assets/releases.svg" width="27%" alt="Release notes" /></a>
+</p>
+
+---
+
 <p>
-  <a href="https://www.edutechsrm.in"><img src="assets/edutechsrm.webp" width="84" align="left" alt="EdutechSRM dashboard" /></a>
-  <strong>EdutechSRM</strong> &nbsp; <code>Next.js</code><br />
+  <a href="https://www.edutechsrm.in"><img src="assets/edutechsrm.webp" width="84" align="left" alt="EdutechSRM web dashboard" /></a>
+  <strong>EdutechSRM Web</strong> &nbsp; <code>Next.js</code><br />
   <strong>250+ students</strong> use this dashboard to check attendance, timetables, marks and CGPA.<br />
-  <a href="https://www.edutechsrm.in">Open dashboard ↗</a> &nbsp; · &nbsp; <a href="https://github.com/coderaarav12/edutechsrm-frontend-in">Source</a>
+  <a href="https://www.edutechsrm.in"><img src="assets/open.svg" alt="Open dashboard" /></a> <a href="https://github.com/coderaarav12/edutechsrm-frontend-in"><img src="assets/source.svg" alt="Source" /></a>
 </p>
 <br clear="left" />
 
@@ -25,7 +42,7 @@ Most of my projects start with something I do every day, like checking my next c
   <a href="https://greatmedia-hub.pages.dev"><img src="assets/greatmedia.webp" width="84" align="left" alt="GreatMedia movie browser" /></a>
   <strong>GreatMedia</strong> &nbsp; <code>Node.js</code><br />
   Search movies, TV shows and anime across TMDB and AniList in a single catalog.<br />
-  <a href="https://greatmedia-hub.pages.dev">Browse catalog ↗</a> &nbsp; · &nbsp; <a href="https://github.com/coderaarav12/media-hub-frontend">Frontend</a> &nbsp; · &nbsp; <a href="https://github.com/coderaarav12/media-hub-api">API</a>
+  <a href="https://greatmedia-hub.pages.dev"><img src="assets/open.svg" alt="Browse catalog" /></a> <a href="https://github.com/coderaarav12/media-hub-frontend"><img src="assets/frontend.svg" alt="Frontend" /></a> <a href="https://github.com/coderaarav12/media-hub-api"><img src="assets/api.svg" alt="API" /></a>
 </p>
 <br clear="left" />
 
@@ -33,7 +50,7 @@ Most of my projects start with something I do every day, like checking my next c
   <a href="https://coderaarav12.github.io/TaskFlex/"><img src="assets/taskflex.webp" width="84" align="left" alt="TaskFlex for Windows 11" /></a>
   <strong>TaskFlex</strong> &nbsp; <code>Windows 11</code><br />
   Stack live widgets, preview windows and track memory usage on a floating taskbar.<br />
-  <a href="https://coderaarav12.github.io/TaskFlex/">See TaskFlex ↗</a> &nbsp; · &nbsp; <a href="https://github.com/coderaarav12/TaskFlex">Source</a>
+  <a href="https://coderaarav12.github.io/TaskFlex/"><img src="assets/open.svg" alt="See TaskFlex" /></a> <a href="https://github.com/coderaarav12/TaskFlex"><img src="assets/source.svg" alt="Source" /></a>
 </p>
 <br clear="left" />
 

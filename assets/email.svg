@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="44" viewBox="0 0 176 44">
+  <title>Email</title>
+  <g shape-rendering="crispEdges">
+    <path fill="#413866" d="M5 0h166v3h4v38h-4v3H5v-3H1V3h4z"/>
+    <path fill="#1d1938" d="M6 2h164v3h3v33h-3v3H6v-3H3V5h3z"/>
+    <g transform="translate(25 8)"><path fill="#e77284" d="M1 5h24v17H1z"/>
+    <path fill="#ffada4" d="M1 8h24v12H1z"/><path fill="#923d68" d="M1 6h4v2h4v2h3v2h2v-2h3V8h4V6h4v3h-3v2h-4v2h-3v2h-4v-2H8v-2H4V9H1z"/>
+    <path fill="#ffe3c9" d="M1 4h24v2h-4v2h-4v2h-3v2h-2v-2H9V8H5V6H1z"/></g>
+  </g>
+  <text x="58" y="27.5" fill="#ffaaa7" font-family="Consolas, Menlo, monospace" font-weight="bold" font-size="18">Email</text>
+  <path fill="#ffaaa7" d="M151 14h10v10h-2v-6h-2v2h-2v2h-2v2h-2v2h-2v-3h2v-2h2v-2h2v-1h2v-2h-6z"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="44" viewBox="0 0 176 44">
+  <title>Portfolio</title>
+  <g shape-rendering="crispEdges">
+    <path fill="#413866" d="M5 0h166v3h4v38h-4v3H5v-3H1V3h4z"/>
+    <path fill="#1d1938" d="M6 2h164v3h3v33h-3v3H6v-3H3V5h3z"/>
+    <g transform="translate(11 8)"><path fill="#ff9f5d" d="M8 2h10v2h4v4h2v10h-2v4h-4v2H8v-2H4v-4H2V8h2V4h4z"/>
+    <path fill="#ffda87" d="M8 5h9v2h4v4H5V8h3zm-3 9h16v3h-3v3H8v-3H5z"/>
+    <path fill="#9b4c60" d="M10 3h2v4h-2v4H8V7h2zm4 0h2v4h2v4h-2V7h-2zM8 14h2v4h2v5h-2v-4H8zm8 0h2v5h-2v4h-2v-5h2zM3 11h20v3H3z"/></g>
+  </g>
+  <text x="44" y="27.5" fill="#ffc277" font-family="Consolas, Menlo, monospace" font-weight="bold" font-size="18">Portfolio</text>
+  <path fill="#ffc277" d="M151 14h10v10h-2v-6h-2v2h-2v2h-2v2h-2v2h-2v-3h2v-2h2v-2h2v-1h2v-2h-6z"/>
+</svg>

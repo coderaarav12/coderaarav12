@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="182" height="70" viewBox="0 0 182 70">
+  <title>Release notes</title>
+  <rect x="12" y="12" width="158" height="46" rx="6" fill="#1d1938" stroke="#55497f" stroke-width="1.5"/>
+  <g transform="translate(23 24) scale(1.1)" fill="none" stroke="#ffc47a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3v7l8 8 8-8-8-8H3z"/><circle cx="6.4" cy="6.4" r="1.2"/></g>
+  <text x="53" y="40.5" fill="#fff0dd" font-size="16" font-weight="bold" font-family="Arial, sans-serif">Release notes</text>
+</svg>
