@@ -13,11 +13,11 @@
 
 I am a **Computer Science & Engineering (AIML)** student at **SRM Institute of Science and Technology, Kattankulathur**. I build full-stack applications, explore state-of-the-art AI/ML workflows, and care about making interfaces feel fast, clear, and genuinely useful.
 
-- 🎓 **Education:** B.Tech in CSE with Artificial Intelligence & Machine Learning at SRMIST KTR
-- 🚀 **Currently Building:** AI-integrated campus platforms, digital trust tooling, and serverless edge architectures
-- 💡 **Core Interests:** Distributed systems, Explainable AI, PWA development, and developer productivity tools
-- 🎨 **Creative Background:** 3+ years in video editing, post-production, and motion graphics with Adobe Premiere Pro & After Effects
-- 📍 **Location:** Chennai, Tamil Nadu, India
+- **Education:** B.Tech in CSE with Artificial Intelligence & Machine Learning at SRMIST KTR
+- **Currently Building:** AI-integrated campus platforms, digital trust tooling, and serverless edge architectures
+- **Core Interests:** Distributed systems, Explainable AI, PWA development, and developer productivity tools
+- **Creative Background:** 3+ years in video editing, post-production, and motion graphics with Adobe Premiere Pro & After Effects
+- **Location:** Chennai, Tamil Nadu, India
 
 ---
 
