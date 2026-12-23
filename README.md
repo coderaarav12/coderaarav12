@@ -47,10 +47,10 @@
 <br clear="left" />
 
 <p>
-  <a href="https://coderaarav12.github.io/TaskFlex/"><img src="assets/taskflex.webp" width="84" align="left" alt="TaskFlex for Windows 11" /></a>
+  <a href="https://taskflex.pages.dev/"><img src="assets/taskflex.webp" width="84" align="left" alt="TaskFlex for Windows 11" /></a>
   <strong>TaskFlex</strong> &nbsp; <code>Windows 11</code><br />
   Stack live widgets, preview windows and track memory usage on a floating taskbar.<br />
-  <a href="https://coderaarav12.github.io/TaskFlex/"><img src="assets/open.svg" alt="See TaskFlex" /></a> <a href="https://github.com/coderaarav12/TaskFlex"><img src="assets/source.svg" alt="Source" /></a>
+  <a href="https://taskflex.pages.dev/"><img src="assets/open.svg" alt="See TaskFlex" /></a> <a href="https://github.com/coderaarav12/TaskFlex"><img src="assets/source.svg" alt="Source" /></a>
 </p>
 <br clear="left" />
 
